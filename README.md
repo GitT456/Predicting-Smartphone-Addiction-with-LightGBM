@@ -31,6 +31,26 @@ Predict the probability that a user is addicted to smartphones using behavioral 
 
 ---
 
+# 📥 Dataset
+
+To keep this repository lightweight, the original competition dataset is **not included**.
+
+Download the dataset directly from the official Kaggle competition page:
+
+🔗 https://www.kaggle.com/competitions/playground-series-s6e8
+
+After downloading, create the following folder structure:
+
+```
+input/
+├── train.csv
+└── test.csv
+```
+
+The notebook expects the dataset to be located inside the **input/** directory.
+
+---
+
 # 📂 Dataset Features
 
 The dataset contains information describing user behavior and smartphone usage patterns.
